@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+*.env
+.DS_Store
+default_workspace/config.user.yaml
+*.egg-info/
+.venv/
+uv.lock
