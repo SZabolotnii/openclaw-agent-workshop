@@ -2,6 +2,7 @@
 
 [![База](https://img.shields.io/badge/База-build--your--own--openclaw-orange)](https://github.com/czl9707/build-your-own-openclaw)
 [![Мова](https://img.shields.io/badge/Мова-Українська-blue)](#)
+[![🇬🇧 EN](https://img.shields.io/badge/🇬🇧%20EN-README.en.md-lightgrey)](README.en.md)
 [![Ліцензія](https://img.shields.io/badge/Ліцензія-MIT-green)](LICENSE)
 
 Практичний курс з побудови AI-агентів з нуля на базі архітектури [OpenClaw](https://github.com/openclaw/openclaw).
